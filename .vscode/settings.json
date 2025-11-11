@@ -1,0 +1,24 @@
+{
+  "cSpell.words": [
+    "asyncio",
+    "msgraph",
+    "OnlineMeetingsRequestBuilder",
+    "RequestConfiguration",
+    "DeviceCodeCredential",
+    "dotenv",
+    "load_dotenv",
+    "tenant",
+    "graph",
+    "query",
+    "req",
+    "meetingInfo",
+    "joinWebUrl",
+    "Kiota",
+    "kiota",
+    "kiota_abstractions"
+  ],
+  "cSpell.enableFiletypes": [
+    "python"
+  ]
+}
+
